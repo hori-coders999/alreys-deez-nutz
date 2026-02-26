@@ -1,0 +1,15 @@
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Gallery</a></li>
+        <li>
+            <a href="#">Favorite Songs ▼</a>
+            <ul>
+                <li><a href="https://www.youtube.com/watch?v=OqBuXQLR4Y8" target="_blank">Best Friend</a></li>
+                <li><a href="https://www.youtube.com/watch?v=vezI8Opd8a4" target="_blank">A Thousand Years</a></li>
+                <li><a href="https://www.youtube.com/watch?v=Ip6cw8gfHHI" target="_blank">Here with Me</a></li>
+            </ul>
+        </li>
+        <li><a href="#">About Me</a></li>
+        <li><a href="#">Contact & Anime Recs</a></li>
+    </ul>
+</nav>
